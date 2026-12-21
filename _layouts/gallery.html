@@ -1,0 +1,22 @@
+---
+layout: default
+---
+
+<div class="gallery-page">
+  <div class="gallery-head">
+    {%-include back_link.html-%}
+    <h1>{{ page.title }}</h1>
+    {{ content }}
+  </div>
+
+  <div class="gallery">
+    {%- for d in site.data.diagrams -%}
+    <figure>
+      <a href="{{ d.src | relative_url }}" title="{{ d.caption | remove: '`' | escape }}">
+        <img src="{{ d.src | relative_url }}" alt="{{ d.caption | remove: '`' | escape }}">
+      </a>
+      <figcaption><a href="{{ d.url }}">{{ d.article | downcase }}</a></figcaption>
+    </figure>
+    {%- endfor -%}
+  </div>
+</div>

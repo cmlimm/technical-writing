@@ -1,0 +1,39 @@
+# For documentation on this file, see:
+# https://github.com/riggraz/no-style-please#customize-the-menu
+
+entries:
+  - title: i'm a technical writer, i like
+    entries:
+      - title: interpreting vague developer's explanations
+      - title: making diagrams
+        url: diagrams
+      - title: tinkering
+
+  - title: about/cv/resume
+    url: cv
+
+  - title: some of my publicly available work
+    entries:
+      - title: lincheck documentation
+        url: https://kotlinlang.org/docs/lincheck-guide.html
+      - title: roadcraft modding documentation
+        url: https://roadcraft-modding.prismray.io/
+
+  - title: some of my non-public work
+    entries:
+      - title: standalone articles 
+        post_list:
+          category: standalone article
+
+      - title: api documentation
+        url: sound-api.html
+
+  # - title: a jumble of thoughts on technical writing
+  #   url: thoughts
+
+  - title: personal fun stuff
+    entries:
+      - title: in-game website for the ttrpg party i'm DMing (Lancer!)
+        url: https://cmlimm.github.io/lancer-briefings-cmlimm/status
+      - title: unfinished D&D character editor that i'm still proud of :D
+        url: https://github.com/cmlimm/JADChaM

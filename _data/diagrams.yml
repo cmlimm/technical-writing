@@ -1,0 +1,44 @@
+- src: assets/imgs/lincheck/scenario-vs-schedule.png
+  caption: An execution scenario compared to two execution schedules. In the second schedule, the first operation is interrupted by the second one.
+  article: Lincheck guide
+  url: https://kotlinlang.org/docs/lincheck-guide.html
+
+- src: assets/imgs/lincheck/execution_schedules.svg
+  caption: Four execution schedules of one scenario. In each schedule, the operations interrupt each other at different times.
+  article: "Lincheck: how to test data structures"
+  url: https://kotlinlang.org/docs/lincheck-how-to-test-data-structures.html
+
+- src: assets/imgs/lincheck/model-checking.svg
+  caption: Four execution schedules that Lincheck models for one two-thread scenario with a single thread switch.
+  article: "Lincheck: model checking"
+  url: https://kotlinlang.org/docs/lincheck-model-checking.html
+
+- src: assets/imgs/lincheck/verification-process.svg
+  caption: Lincheck compares a concurrent execution to different sequential executions.
+  article: "Lincheck: results validation"
+  url: https://kotlinlang.org/docs/lincheck-results-validation.html
+
+- src: assets/imgs/lincheck/verification-process-seq.svg
+  caption: The same comparison, with sequential executions that use a separate sequential version of the structure.
+  article: "Lincheck: results validation"
+  url: https://kotlinlang.org/docs/lincheck-results-validation.html
+
+- src: assets/imgs/lincheck/reorder.gif
+  caption: "Two threads reordered into one: `put(1)` moves first, so `poll()` correctly returns `1`."
+  article: "Lincheck: results validation"
+  url: https://kotlinlang.org/docs/lincheck-results-validation.html
+
+- src: assets/imgs/memory-order.png
+  caption: Commonly used memory barriers.
+  article: Memory ordering
+  url: memory-ordering.html
+
+- src: assets/imgs/store-load.png
+  caption: Which memory barriers enforce which order. Store-load order needs a sequential consistency barrier.
+  article: Memory ordering
+  url: memory-ordering.html
+
+- src: assets/imgs/job-order.png
+  caption: The sound system update jobs and the order in which they run within a frame.
+  article: Sound system API reference
+  url: sound-api.html

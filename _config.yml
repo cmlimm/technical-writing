@@ -1,10 +1,10 @@
-title: no style, please! # name of the site
-author: Riccardo Graziosi # name of site's author
-email: riccardo.graziosi97@gmail.com # email of site's author
-url: https://riggraz.dev # root address of the site
-baseurl: "/no-style-please" # subpath of the site, e.g. "/blog" (leave it blank "" if you're site shouldn't use a subpath)
+title: Anton Motylev # name of the site
+author: Anton Motylev # name of site's author
+email: anton.motylev@proton.me # email of site's author
+url: "" # set automatically by the GitHub Actions workflow
+baseurl: "" # subpath of the site, e.g. "/blog" (leave it blank "" if you're site shouldn't use a subpath)
 description: > # description of the site (multiple lines allowed)
-  A (nearly) no-CSS, fast, minimalist Jekyll theme.
+  Anton's personal website.
 
 permalink: /:slug.html
 
@@ -25,13 +25,17 @@ sass:
 
 plugins:
   - jekyll-feed
-  - jekyll-seo-tag
-  - jektex
 
-jektex:
-  cache_dir: ".jektex-cache"
-  ignore: ["*.xml"]
-  silent: false
-  macros:
-    - ["\\Q", "\\mathbb{Q}"]
-    - ["\\C", "\\mathbb{C}"]
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - .jekyll-cache
+  - .sass-cache
+  - .jektex-cache
+  - .github
+  - _screenshots
+  - README.md
+  - LICENSE.txt
+  - no-style-please.gemspec

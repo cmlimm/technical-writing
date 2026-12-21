@@ -5,7 +5,7 @@ title: CV
 
 [download as PDF](assets/Anton-Motylev-CV.pdf)
 
-Belgrade, Serbia · [anton.motylev@proton.me](mailto:anton.motylev@proton.me)
+Belgrade, Serbia · anton [dot] motylev [at] proton [dot] me
 
 A technical writer with 3 years of experience and a background in computer science and machine learning.
 
@@ -19,7 +19,7 @@ A technical writer with 3 years of experience and a background in computer scien
 ## Work experience
 
 ### JetBrains, Serbia
-*Technical Writer, Kotlin department* · 02/2026 → 02/2027
+*Technical Writer, Kotlin department* · 02/2026 → 01/2027
 
 - Rewrote the documentation for [Lincheck](https://kotlinlang.org/docs/lincheck-guide.html), a framework
   for testing concurrent code on the JVM, and created its [diagrams](diagrams).

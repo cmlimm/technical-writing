@@ -19,14 +19,14 @@ A technical writer with 3 years of experience and a background in computer scien
 ## Work experience
 
 ### JetBrains, Serbia
-*Technical Writer, Kotlin department* · 02/2026 → 01/2027
+*Technical Writer, Kotlin department* · 02/2026 → current
 
 - Rewrote the documentation for [Lincheck](https://kotlinlang.org/docs/lincheck-guide.html), a framework
   for testing concurrent code on the JVM, and created its [diagrams](diagrams).
 - Maintained the Kotlin Multiplatform documentation, focusing on testing setup and previews.
 
 ### Saber Interactive, Armenia
-*Technical Writer* · 06/2023 → 10/2025
+*[Technical Writer](https://www.mobygames.com/person/1729210/anton-motylev/)* · 06/2023 → 10/2025
 
 - Wrote the public [modding documentation](https://roadcraft-modding.prismray.io/) for RoadCraft
   and managed its publication end to end.
